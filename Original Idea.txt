@@ -1,0 +1,14 @@
+Save the entire Tracking Summary Week excel spreadsheet as one single CSV file. 
+Use a Python script to loop through the entire "Request #" column and remove the hyphens at the end of each request #, if there is one. 
+Create a Python function with two constructors. CONSTRUCTOR 1: takes a request # as a string input, ignores any hyphens at the end of the input string, and outputs the indices of all CSV rows that have that request #. CONSTRUCTOR 2: takes a request # as a string input AND a date, ignores any hyphens at the end of the input string, and outputs the index of the CSV row that has that request # and date. 
+Use VBA to write a function that extracts the comment of a single Excel cell as a String. Then, use that function to generate a  2D array, such that each row lists out: a comment, the week, the date, and the request #. 
+Use Python to loop through that 2D array. For every row's comment, check if the number of times that the string "reassigned" appears, equals the number of times that the string "not reassigned" appears. If the two are equal, then the comment does not say "reassigned" by itself, only "not reassigned". But if the two are not equal, then at some point, the comment says "reassigned" without saying "not reassigned".
+Use Python to generate a new 2D array, just like the last one. The only difference is that this new one will only contain rows with comments that satisfied the condition above, i.e. comments that included reassigned construction flaggers. 
+Now, display the 2D array and manually sift through it, checking whether each comment actually demonstrates construction flagger reassignment.
+For comments that correctly demonstrate construction flagger reassignment, make a new column to the right and record the number of flaggers reassigned.
+For comments that do not correctly demonstrate construction flagger reassignment, input 0 for the number of flaggers reassigned.
+Download a section of this spreadsheet as a CSV file, where each row contains the date and request #. (REMINDER: remove the hyphenated ends of each request #.)
+Use Python to make a list and loop through every row of that CSV file, and do TWO THINGS.
+1. Check if that row's request # is in the 2d array of reassigned construction flaggers. If so, then append the number of reassigned construction flaggers to the end of the list. If not, then append 0.
+Afterwards, turn the list into a String, then into a CSV file (you can put it into Notepad and tweak it so that it is a CSV file.) Then upload that CSV file to Excel, and copy-paste the column of the number of reassigned cfs from that spreadsheet into this spreadsheet's respective column. 
+2. Using the date and request # from each row, append to another list the flagging quarters of each request. Same as with the above step, turn it into a CSV file (or make it part of the previous CSV file). Paste it into this spreadsheet's respective column for "Flagging Quarters". 

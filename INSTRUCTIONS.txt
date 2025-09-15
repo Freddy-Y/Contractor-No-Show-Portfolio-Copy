@@ -1,0 +1,72 @@
+The following is a thorough, step-by-step guide for how to use this project to automate the collection of data regarding no-show contractors.
+
+NO PROGRAMMING KNOWLEDGE OR BACKGROUND IS REQUIRED TO FOLLOW THESE STEPS. USERS CAN RUN THE CODE WITHOUT UNDERSTANDING HOW IT WORKS. 
+
+REQUIRED:
+- Microsoft 365 (for access to Desktop Excel)
+
+- Google Colab account (make one here: colab.research.google.com)
+Explanation: Google Colab is the cloud-based program used to run the code. 
+Without Google Colab, the user will need to install Python 3 and run the notebooks on their local device. 
+
+- The two spreadsheets:
+    - "CF Trackng Summary Week"
+    - "Contractor No Show"
+
+- The code, comprising of two files: 
+    - Contractor_No_Show.ipynb
+    - Module1.bas
+
+**************************************************************************************************************************************************************
+
+PART 1: GET THE "CONSTRUCTION FLAGGING RECORDS" SPREADSHEET
+
+1. Open up the CF Tracking Summary Week workbook in Excel. (i.e. it may be named "CF Tracking Summary Week # 28 2025_")
+2. On the bar at the top of the Excel window, find the "Developer" tab (this will only be accessible on Desktop Excel, not on Web Excel) and click it
+3. Click the leftmost button, called "Visual Basic"
+
+You will now be directed to a new window with a grey background. 
+You may see a bar on the left-hand side, titled "Project - VBAProject" at the top, displaying all of the sheets in the Excel workbook. 
+If you do NOT see this bar, please click the "View" button from the bar at the top of the window, and select the "Project Explorer" option.
+
+4. Inside of the project explorer (the left-hand bar), scroll to the top and find where it says "VBAProject" in bolded text.
+5. Right-click it, select "Insert", then click "Module". 
+
+You will now be directed to a white text box where you can begin typing code. 
+Please find the code file "Module1.bas", copy all of the code inside of it, and paste it into that white text box.
+
+6. From the top bar (the same bar with the "View" button), click the "Run" button and select "Run Sub/UserForm".
+7. Wait a couple of moments as the new spreadsheet loads. 
+8. Locate the new spreadsheet's window on your computer and open it. 
+9. On the Excel top bar, select the "File" tab and click "Save As".
+10. Name the file "Construction Flagging Records" and make sure the file type is .xlsx (which should be selected by default). 
+11. Save this file to somewhere so that you can find it easily.
+
+
+PART 2: Complete the "Contractor No Show" spreadsheet
+
+1. On Chrome or a similar internet browser, open up Google Colab (url: https://colab.research.google.com/)
+2. If you are not already signed into Google Colab, please sign in using the blue button on the top right of the website
+3. Find the "File" tab on the window's top bar, select the "Upload notebook" option, and click the blue "Browse" button
+4. Upload the code file Contractor_No_Show.ipynb
+
+Google Colab will now open up the code file on that page. 
+
+5. Look carefully on the left-hand side of the website. You should see a left-hand side bar with 5 small icons. Please click the bottommost folder-shaped icon.
+
+Wait a couple of seconds for the runtime to load. You should eventually see two folder icons, the bottom one titled "sample_data". 
+However, there is a small chance that the file directory does not show up, and you only see: "Connecting to a runtime to enable file browsing"
+If that is the case, please click the "Reconnect" button at the top right. It should be below the "Share" button and below your profile picture. 
+
+6. In the file directory, you should see a leftmost icon shaped like a piece of paper, with the top-right corner folded down, and a big arrow. Click it.
+7. Upload two files:
+    - The "Construction Flagging Records" spreadsheet that we downloaded in Part 1
+    - The "Contractor No Show" spreadsheet that we want to fill out
+8. Click the "Run all" button at the top left of the website, right underneath the "Runtime" and "Tools" tabs in the top bar. 
+
+After about 5 - 10 seconds, the page will automatically scroll down to a little text box.
+This box will be labeled: "Please paste in the name of the Contractor No Show spreadsheet file".
+Please paste in the name of the COntractor No Show spreadsheet file. You may choose to omit the .xlsx ending. 
+
+After about 15 - 20 seconds, a new file will appear in the file directory, titled: "COMPLETED Contractor No Show.xlsx". 
+This file is your Contractor No Show spreadsheet, but now with the two columns filled in: "Flagging Quarters" and "# of Flaggers Reassigned".
